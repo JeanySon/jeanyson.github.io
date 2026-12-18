@@ -166,6 +166,11 @@
      <section id="news-section" class="testimonials-section section">
         <!--<h2 class="section-title">Testimonials</h2>-->
 
+         <ol class="carousel-indicators">
+            <li data-target="#testimonials-carousel"
+                data-slide-to="0" class="active"></li>
+        </ol>
+         
         <div id="testimonials-carousel" class="testimonials-carousel carousel slide" data-interval="8000">
 
             <!-- Indicators -->
@@ -218,7 +223,7 @@
         <div class="text-center">
              <button type="button" class="btn btn-link"
                   id="news-toggle" aria-expanded="false">
-                  Show more
+                    More
              </button>
         </div>
 
@@ -817,7 +822,7 @@
         const expanded = document.getElementById('news-section')
                                  .classList.toggle('show-all');
 
-        this.textContent = expanded ? 'Show less' : 'Show more';
+        this.textContent = expanded ? 'Less' : 'More';
         this.setAttribute('aria-expanded', expanded);
     });
 </script>
